@@ -2,15 +2,24 @@
   "name": "@davidwells/sync-request",
   "version": "1.0.0",
   "description": "Make synchronous web requests - JavaScript version with minimal dependencies",
-  "main": "lib/index.js",
+  "main": "src/index.js",
+  "browser": "src/browser.js",
+  "exports": {
+    ".": {
+      "node": "./src/index.js",
+      "browser": "./src/browser.js",
+      "worker": "./src/worker.js",
+      "default": "./src/index.js"
+    },
+    "./browser": "./src/browser.js",
+    "./worker": "./src/worker.js"
+  },
   "files": [
-    "lib/",
+    "src/",
     "README.md"
   ],
   "scripts": {
-    "build": "mkdir -p lib && cp -r src/* lib/",
-    "test": "uvu test",
-    "prepublishOnly": "npm run build"
+    "test": "uvu test"
   },
   "dependencies": {
     "http-response-object": "^3.0.2"
