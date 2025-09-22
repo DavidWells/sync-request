@@ -1,0 +1,47 @@
+{
+  "name": "@davidwells/sync-request",
+  "version": "1.0.0",
+  "description": "Make synchronous web requests - JavaScript version with minimal dependencies",
+  "main": "src/index.js",
+  "browser": "src/browser.js",
+  "exports": {
+    ".": {
+      "node": "./src/index.js",
+      "browser": "./src/browser.js",
+      "worker": "./src/worker.js",
+      "default": "./src/index.js"
+    },
+    "./browser": "./src/browser.js",
+    "./worker": "./src/worker.js"
+  },
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "uvu test"
+  },
+  "dependencies": {
+    "http-response-object": "^3.0.2"
+  },
+  "devDependencies": {
+    "uvu": "^0.5.6"
+  },
+  "keywords": [
+    "http",
+    "request", 
+    "sync",
+    "synchronous",
+    "xhr",
+    "ajax"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DavidWells/sync-request.git"
+  },
+  "author": "David Wells <hello@davidwells.io>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
